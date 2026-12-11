@@ -17,7 +17,7 @@ At the repo level, UART is treated as a line-oriented ASCII protocol:
 - `ezo_uart_read_line()` reads one CR-terminated line
 - successful reads return a null-terminated text line
 
-That matches the contract in [`src/ezo_uart.h`](../../src/ezo_uart.h) and the framing logic in [`src/ezo_uart.c`](../../src/ezo_uart.c).
+That matches the contract in [`src/ezo_uart.h`](../../../src/ezo_uart.h) and the framing logic in [`src/ezo_uart.c`](../../../src/ezo_uart.c).
 
 ## Response Shapes
 
@@ -105,7 +105,7 @@ The optional `discard_input` transport hook exists for exactly that reason.
 
 ## Timing
 
-The generic timing hints in [`src/ezo.c`](../../src/ezo.c) are conservative defaults, not a product-accurate UART timing database.
+The generic timing hints in [`src/ezo.c`](../../../src/ezo.c) are conservative defaults, not a product-accurate UART timing database.
 
 For example:
 

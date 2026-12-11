@@ -14,7 +14,7 @@ The repo treats EZO I2C as an addressed command-and-response device model:
 2. wait long enough for the device to process it
 3. perform a later addressed read to fetch the response frame
 
-That is why the transport contract is a single injected `write_then_read(...)` callback in [`src/ezo_i2c.h`](../../src/ezo_i2c.h).
+That is why the transport contract is a single injected `write_then_read(...)` callback in [`src/ezo_i2c.h`](../../../src/ezo_i2c.h).
 
 ## Response Frame Shape
 
@@ -24,7 +24,7 @@ At the repo level, an I2C response frame is interpreted as:
 2. an ASCII payload when present
 3. a terminating null byte in the text-oriented path
 
-The current implementation centralizes this in [`src/ezo_i2c.c`](../../src/ezo_i2c.c).
+The current implementation centralizes this in [`src/ezo_i2c.c`](../../../src/ezo_i2c.c).
 
 ## Status Byte Mapping
 
@@ -48,7 +48,7 @@ An important contract point is that a valid device status is separate from the l
 
 I2C callers own timing in the same way UART callers do.
 
-The generic timing hints in [`src/ezo.c`](../../src/ezo.c) are only broad defaults. Vendor documentation shows product-specific and command-specific delays, so the safest model is:
+The generic timing hints in [`src/ezo.c`](../../../src/ezo.c) are only broad defaults. Vendor documentation shows product-specific and command-specific delays, so the safest model is:
 
 - use repo timing hints as fallback
 - use product knowledge when you have it
