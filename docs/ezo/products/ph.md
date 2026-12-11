@@ -160,7 +160,7 @@ Known issues below the version that fixed them:
 
 ## Timing Notes
 
-The vendor material for pH reads is slightly context-dependent, but it stays below the generic `1000 ms` fallback in [`src/ezo.c`](../../src/ezo.c). The current repo hint remains acceptable as a conservative default, but product-aware code should prefer the pH-specific expectation.
+The vendor material for pH reads is slightly context-dependent, but it stays below the generic `1000 ms` fallback in [`src/ezo.c`](../../../src/ezo.c). The current repo hint remains acceptable as a conservative default, but product-aware code should prefer the pH-specific expectation.
 
 Calibration and protocol-control operations should still be treated as command-specific rather than inferred from the one-shot read time.
 
